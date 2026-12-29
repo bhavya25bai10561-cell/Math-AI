@@ -1,4 +1,5 @@
 Place-Value Scaling, Infinitesimal Limits, and Fractional-Order Calculus in AI
+10.5281/zenodo.1234567
 
 This repository contains the standalone Python 3 experimental suite accompanying the paper "Place-Value Scaling, Infinitesimal Limits, and Fractional-Order Calculus in Artificial Intelligence".
 
