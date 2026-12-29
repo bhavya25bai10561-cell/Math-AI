@@ -4,8 +4,8 @@ This repository contains the standalone Python 3 experimental suite accompanying
 
 Overview of the Four Modules
 
-• Module 1 (run_radix_and_digit_scaling): Computes sequential radix shifts (\(\text{Value}(m, k, d) = \frac{d}{10^{m+k}}\)) and single-digit place-value scaling (\(0.a = 0.1 \times a\)).
-• Module 2 (run_quantized_neural_network): Trains a single-neuron regression model using RMSProp with epsilon stabilization and compresses the learned weights into integers using a \(0.001\) scale factor.
+• Module 1 (run_radix_and_digit_scaling): Computes sequential radix shifts and single-digit place-value scaling.
+• Module 2 (run_quantized_neural_network): Trains a single-neuron regression model using RMSProp with epsilon stabilization and compresses the learned weights into integers using a scale factor.
 • Module 3 (run_underflow_simulation): Simulates vanishing gradients and IEEE 754 floating-point underflow to 0.0 across deep network layers.
 • Module 4 (run_fractional_ai): Evaluates Riemann–Liouville fractional derivatives, infinite-order polynomial differentiation collapse, and fractional-order gradient descent.
 
