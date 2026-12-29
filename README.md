@@ -13,15 +13,6 @@ Requirements
 
 • Python 3.6 or higher (uses only the built-in math module—no external libraries required).
 
-How to Run
-
-1. Clone the repository or download the Python script (e.g., experiments.py):bash
-git clone https://github.com/yourusername/place-value-fractional-ai.git
-cd place-value-fractional-ai
-Use code with caution.
-2. Run the script in your terminal or Google Colab:bash
-python experiments.py
-Use code with caution.
 
 Citation
 
